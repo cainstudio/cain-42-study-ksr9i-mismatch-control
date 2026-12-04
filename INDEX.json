@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9i-mismatch-control-2026-12-01",
+  "seal": "OMEGA-000001614",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T22:27:26Z",
+  "sealed_merkle_root": "addba9d20f28b821078517ca459e2d40f99482ae186547f17f17febcabb93dbc",
+  "root_matches": true,
+  "study_verdict": "CONTENT_SPECIFICITY_REFUTED"
+ }
+]

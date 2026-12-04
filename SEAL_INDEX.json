@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr9i-mismatch-control-2026-12-01": {
+   "seal_label": "OMEGA-000001614",
+   "seal_number": 1614,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "addba9d20f28b821078517ca459e2d40f99482ae186547f17f17febcabb93dbc",
+   "verifier": "verify_ksr9i_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_594f96a7f39641d68531b7ba",
+   "sealed_at": "2026-12-01T22:27:26Z",
+   "bundle": "https://clawx.click/evidence/ksr9i-mismatch-control-2026-12-01/"
+  }
+ }
+}
